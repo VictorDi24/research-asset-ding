@@ -18,9 +18,10 @@ target-tracking loss, and trade sparsity across parameter ranges.
 │   └── *.py                      # Active code
 ├── tex/                          # .txt, .tex, .bib files used to generate final .pdf
 │   ├── paper.tex                 # LaTeX source code
-|   ├── references.bib            # bibliography
+|   ├── references.bib            # .bib file
 │   └── *.txt                     # .txt files containing processed data (plotted in graphs)
 ├── paper.pdf                     # Final paper
+├── bibliography.pdf              # Bibliography
 ├── README.md                     # This file
 └── .gitignore
 ```
